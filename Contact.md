@@ -1,6 +1,8 @@
 ---
 layout: page
-title: Contact - One Trip to Another
+title: Contact
+description: "Get in touch with Chinmay Nema about travel plans, itineraries or collaborations – via e-mail, Instagram, Facebook or LinkedIn."
+image: /assets/images/pages/contact/Contact_1.jpg
 heading: Contact
 featured_image: assets/images/pages/contact/Contact.jpg
 ogimage: assets/images/pages/contact/Contact_1.jpg

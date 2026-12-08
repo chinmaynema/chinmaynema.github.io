@@ -5,26 +5,17 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta property="og:type"               content="website" />
-    <meta property="og:title"              content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.name | escape }}{% endif %}" />
-    <meta property="og:description"        content="Get insights and tips to get more out of your trips!" />
-    <meta property="og:image"              content="https://onetriptoanother.com/{{ page.ogimage}}" />
-    <meta property="og:url"		   content="https://onetriptoanother.com{{page.url}}" />
-    <meta property="fb:app_id"             content="315659613166345" />
-	
-    {% if site.plugins_dir contains 'jekyll-seo-tag' %}
-        {% include head-seo.html %}
-    {% else %}
-        <title>{% if page.title %}{{ page.title | escape }}{% else %}{{ site.name | escape }}{% endif %}</title>
-        <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
-        <link rel="canonical" href="{{ page.url | replace:'index.html', '' | absolute_url }}">
-    {% endif %}
+    {% if page.noindex or layout.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
+    {% seo %}
 
     <!-- Site Favicon -->
-    <link rel="shortcut icon" href="{{ site.url }}/{{ site.baseurl }}{{ site.favicon }}" type="image/png" />
+    <link rel="icon" href="{{ site.baseurl }}/{{ site.favicon }}" type="image/x-icon" />
+    <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ '/feed.xml' | absolute_url }}">
 
     <!-- Font Embed Code -->
-	<link href="https://fonts.googleapis.com/css?family=Crimson+Text:400,400i,600,600i|Karla:400,400i,700,700i" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css?family=Crimson+Text:400,400i,600,600i|Karla:400,400i,700,700i&display=swap" rel="stylesheet">
 
     <!-- CSS Styles -->
     <link href="{{ site.baseurl }}/assets/css/style.css" rel="stylesheet">
@@ -40,10 +31,10 @@
 <script>
   window.fbAsyncInit = function() {
     FB.init({
-      appId      : '{315659613166345}',
+      appId      : '315659613166345',
       cookie     : true,
       xfbml      : true,
-      version    : '{v7.0}'
+      version    : 'v18.0'
     });
       
     FB.AppEvents.logPageView();   
@@ -54,7 +45,7 @@
      var js, fjs = d.getElementsByTagName(s)[0];
      if (d.getElementById(id)) {return;}
      js = d.createElement(s); js.id = id;
-     js.src = "https://connect.facebook.net/en_US/sdk.js";
+     js.src = "https://connect.facebook.net/en_US/sdk.js"; js.async = true; js.defer = true;
      fjs.parentNode.insertBefore(js, fjs);
    }(document, 'script', 'facebook-jssdk'));
 </script>
@@ -81,9 +72,9 @@
 
     {% include analytics.html %}
     <!-- Javascript Assets -->
-    <script src="{{ site.baseurl }}/assets/js/jquery-3.3.1.min.js"></script>
-    <script src="{{ site.baseurl }}/assets/js/plugins.js"></script>
-    <script src="{{ site.baseurl }}/assets/js/custom.js"></script>
+    <script src="{{ site.baseurl }}/assets/js/jquery-3.3.1.min.js" defer></script>
+    <script src="{{ site.baseurl }}/assets/js/plugins.js" defer></script>
+    <script src="{{ site.baseurl }}/assets/js/custom.js" defer></script>
 
 </body>
 

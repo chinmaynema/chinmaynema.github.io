@@ -9,6 +9,8 @@ ogimage: Nandi Hills Pics/NandiHillsView_1.jpg
 url: Nandi-Hills
 featured: false
 hidden: false
+description: "Nandi Hills sunrise trip from Bangalore: timings, entry, parking, what to see at the top, crowd tips and a personal one-day itinerary."
+image: "/Nandi Hills Pics/NandiHillsView_1.jpg"
 ---
 
 Wondering where to see a good sunrise near Bangalore? Ask any Bangalorean and Nandi Hills will be the concurrent answer! It's Bangalore's pet getaway destination, where crowds throng early morning on the weekends.
@@ -62,7 +64,7 @@ December beginning
 - We went to the **Sunrise View Point** first. The view is amazing, but it's usually quite crowded
 
 <p align="center">
-<img src="Nandi Hills Pics/ViewPoint_1.jpg" width="49.4%"> <img src="Nandi Hills Pics/ViewPoint_2.jpg" width="49.4%">
+<img loading="lazy" src="Nandi Hills Pics/ViewPoint_1.jpg" width="49.4%"> <img loading="lazy" src="Nandi Hills Pics/ViewPoint_2.jpg" width="49.4%">
 </p>
 
 - Right next to it is the **Yoga Nandeeshwar Temple**, dedicated to Lord Shiva
@@ -73,26 +75,26 @@ December beginning
 	- After about 45 minutes, we decided to take a tour of the rest of the things
 
 <p align="center">
-<img src="Nandi Hills Pics/NandiHillsView.jpg" width="99.4%">
+<img loading="lazy" src="Nandi Hills Pics/NandiHillsView.jpg" width="99.4%">
 </p>
 
 - Walking down, we came across the **Amrutha Sarovar** (meaning “The Lake of Nectar"), a small pond with steps to the water, formed by perennial springs
 
 <p align="center">
-<img src="Nandi Hills Pics/AmruthaSarovar.jpg" width="70%">
+<img loading="lazy" src="Nandi Hills Pics/AmruthaSarovar.jpg" width="70%">
 </p>
 
 - Further down the road was **Tipu Sultan's Fort (Summer Residence)**, which he also called *Tashk-e-Jannat*, meaning "Heaven's Envy"
 
 <p align="center">
-<img src="Nandi Hills Pics/Tipu'sPalace.jpg" width="70%">
+<img loading="lazy" src="Nandi Hills Pics/Tipu'sPalace.jpg" width="70%">
 </p>
 
 - It was 9:15am and we headed to the **Food Stalls** for a quick breakfast, before leaving for Bangalore
 - On our way back, we took a small detour to visit the beautiful and popular **Bhoga Nandeeshwara Temple** at the base of the hill
 
 <p align="center">
-<img src="Nandi Hills Pics/BhoganandeeshwarTemple.jpg" width="70%">
+<img loading="lazy" src="Nandi Hills Pics/BhoganandeeshwarTemple.jpg" width="70%">
 </p>
 
 ## Summary of Things To Do

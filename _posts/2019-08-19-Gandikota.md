@@ -9,6 +9,8 @@ ogimage: Gandikota Pics/GandikotaCover_1.jpg
 url: Gandikota
 featured: false
 hidden: false
+description: "Gandikota, the Grand Canyon of India: 2-day itinerary from Bangalore or Hyderabad, gorge camping, fort, route, costs and tips."
+image: "/Gandikota Pics/GandikotaCover_1.jpg"
 ---
 
 Gandikota, popularly known as the Grand Canyon of India, is surprisingly not that popular! Its unique terrain makes it a one-of-a-kind place in India. This, clubbed with the amazing camping experience, makes it a real hidden gem. Unless you have already been to the Grand Canyon in the USA, I would definitely recommend you to visit Gandikota. The more I heard or read about it, the more I wanted to go there, and finally in August'19, a friend and I planned a weekend trip to Gandikota.
@@ -68,7 +70,7 @@ August mid
 </table>
 
 <p align="center">
-<img src="Gandikota Pics/Gandikota - Best area.png" alt="Best area to stay in Gandikota - Grand Canyon of India" width="90%">
+<img loading="lazy" src="Gandikota Pics/Gandikota - Best area.png" alt="Best area to stay in Gandikota - Grand Canyon of India" width="90%">
 </p>
 
 ## Itinerary
@@ -81,7 +83,7 @@ August mid
 	- 5 minutes on the roadside, for my friend to puke once(!)
 
 <p align="center">
-<img src="Gandikota Pics/5.jpg" alt="Sunflowers on the way to Gandikota - Grand Canyon of India" width="90%">
+<img loading="lazy" src="Gandikota Pics/5.jpg" alt="Sunflowers on the way to Gandikota - Grand Canyon of India" width="90%">
 </p>
 	
 - We reached the **Haritha Resort** in Gandikota (literally the only establishment in that area!) around 2:30pm
@@ -95,8 +97,8 @@ August mid
 	- We spent about 1 hour just exploring the space, the tent, the view - soaking it all in
 
 <p align="center">
-<img src="Gandikota Pics/1.jpg" alt="View of the Gorge at Gandikota - Grand Canyon of India" width="99.4%"><br><br>
-<img src="Gandikota Pics/4.jpg" alt="View from the tent at Gandikota - Grand Canyon of India" width="52.4%"> <img src="Gandikota Pics/IMG_20190817_184554_1.jpg" alt="Tents at Gandikota - Grand Canyon of India" width="46.4%">
+<img loading="lazy" src="Gandikota Pics/1.jpg" alt="View of the Gorge at Gandikota - Grand Canyon of India" width="99.4%"><br><br>
+<img loading="lazy" src="Gandikota Pics/4.jpg" alt="View from the tent at Gandikota - Grand Canyon of India" width="52.4%"> <img loading="lazy" src="Gandikota Pics/IMG_20190817_184554_1.jpg" alt="Tents at Gandikota - Grand Canyon of India" width="46.4%">
 </p>
 
 - We decided to visit the **Gandikota Fort** in the evening
@@ -106,8 +108,8 @@ August mid
 	- We climbed a small wall at the Ranganathaswamy Temple, found a spot on the side-porch cut-off from public view and spent two peaceful hours watching the sun go down in front of us
 
 <p align="center">
-<img src="Gandikota Pics/6.jpg" alt="Temple and Mosque at Gandikota Fort - Grand Canyon of India" width="81%"><br><br>
-<img src="Gandikota Pics/9.jpg" alt="A house made of stones at Gandikota - Grand Canyon of India" width="37.65%"> <img src="Gandikota Pics/IMG_20190817_163344_1.jpg" alt="A structure in Ranganathaswamy Temple at Gandikota Fort - Grand Canyon of India" width="42.35%">
+<img loading="lazy" src="Gandikota Pics/6.jpg" alt="Temple and Mosque at Gandikota Fort - Grand Canyon of India" width="81%"><br><br>
+<img loading="lazy" src="Gandikota Pics/9.jpg" alt="A house made of stones at Gandikota - Grand Canyon of India" width="37.65%"> <img loading="lazy" src="Gandikota Pics/IMG_20190817_163344_1.jpg" alt="A structure in Ranganathaswamy Temple at Gandikota Fort - Grand Canyon of India" width="42.35%">
 </p>
 	
 - Late evening, we returned to the campsite
@@ -115,7 +117,7 @@ August mid
 	- As a good compensation for that, the camp guys put several small bonfires all across the campsite, where people clustered together and sat till late into the night. We had one right in front of our tent
 
 <p align="center">
-<img src="Gandikota Pics/3.jpg" alt="Bonfire at campsite at Gandikota - Grand Canyon of India" width="55%">
+<img loading="lazy" src="Gandikota Pics/3.jpg" alt="Bonfire at campsite at Gandikota - Grand Canyon of India" width="55%">
 </p>
 
 <span style="color: #000000">**Day 2: Hiking - Kayaking - Mylavaram Dam**</span>
@@ -126,7 +128,7 @@ August mid
 	- The views along the route are amazing - looking from different angles at the rugged landmasses rising from the river and the vegetation on them
 
 <p align="center">
-<img src="Gandikota Pics/IMG_20190818_093923_1.jpg" alt="Hiking at Gandikota - Grand Canyon of India" width="99.4%">
+<img loading="lazy" src="Gandikota Pics/IMG_20190818_093923_1.jpg" alt="Hiking at Gandikota - Grand Canyon of India" width="99.4%">
 	People hiking down the canyon to the river
 </p>
 	
@@ -135,8 +137,8 @@ August mid
 	- The water is quite still in that area, only a mild drift of the river, hence making the adventure very safe
 
 <p align="center">
-<img src="Gandikota Pics/2.jpg" alt="Kayaking at Gandikota - Grand Canyon of India" width="99.4%"><br><br>
-<img src="Gandikota Pics/IMG_20190818_085649_1.jpg" alt="Kayaking at Gandikota - Grand Canyon of India" width="49.4%"> <img src="Gandikota Pics/IMG_20190818_091415_1.jpg" alt="View from the kayak at Gandikota - Grand Canyon of India" width="49.4%">
+<img loading="lazy" src="Gandikota Pics/2.jpg" alt="Kayaking at Gandikota - Grand Canyon of India" width="99.4%"><br><br>
+<img loading="lazy" src="Gandikota Pics/IMG_20190818_085649_1.jpg" alt="Kayaking at Gandikota - Grand Canyon of India" width="49.4%"> <img loading="lazy" src="Gandikota Pics/IMG_20190818_091415_1.jpg" alt="View from the kayak at Gandikota - Grand Canyon of India" width="49.4%">
 </p>
 	
 - Post kayaking, we hiked back up, stopping at some of the view points to rest and click pictures
@@ -145,7 +147,7 @@ August mid
 	- Being alone on a dam is one of the most amazing feelings: alone, in front of a vast water body, which is totally calm, held together by a wall of rock, on which you stand. I have had this opportunity some times now and always look forward to it
 
 <p align="center">
-<img src="Gandikota Pics/7.jpg" alt="Mylavaram Dam at Gandikota - Grand Canyon of India" width="80%">
+<img loading="lazy" src="Gandikota Pics/7.jpg" alt="Mylavaram Dam at Gandikota - Grand Canyon of India" width="80%">
 </p>
 
 - The roadtrip back was equally pleasing as the onward journey. But somehow return journeys always seem quicker...

@@ -1,6 +1,8 @@
 ---
 layout: page
-title: Destinations
+title: All Destinations – Travel Guides & Itineraries
+description: "Every destination covered on One Trip To Another – Himachal, Kerala, Tamil Nadu and weekend getaways from Bangalore – with links to each guide."
+image: /assets/images/pages/about/About_1.jpg
 heading: Destinations Covered
 featured_image: 
 ogimage: assets/images/pages/about/About_1.jpg

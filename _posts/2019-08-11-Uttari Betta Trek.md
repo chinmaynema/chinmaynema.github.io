@@ -9,6 +9,8 @@ ogimage: UttariBetta Pics/IMG_20190811_065035_1_1.jpg
 url: Uttari-Betta-Trek
 featured: false
 hidden: false
+description: "Uttari Betta (Hutridurga) night trek near Bangalore: camping at the top, monsoon sunrise, difficulty, cost and tips for the sunrise trek."
+image: "/UttariBetta Pics/IMG_20190811_065035_1_1.jpg"
 ---
 
 A "Sunrise Trek" sounds exciting, and it sure is! You trek at night, camp at the peak and wake up to a beautiful sunrise. Uttari Betta is one such option close to Bangalore. We opted for a trek organised by BMC, during the good monsoon months and it was a great experience by all measures.
@@ -65,7 +67,7 @@ August mid
 	- Without much difficulty, and without being able to see any of the natural beauty around us, we reached the top in about 1.5 hours, packed ourselves into the sleeping bags and dozed off
 
 <p align="center">
-<img src="UttariBetta Pics/IMG_20190811_033739_1_1.jpg" width="80%">
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_033739_1_1.jpg" width="80%">
 </p>
 
 - With the first rays of sun falling on us, we got up to a surreal view and for the first time, saw what a beautiful place we had come to
@@ -73,9 +75,9 @@ August mid
 	- It was extremely calm - we sat silently for a long time. It was extremely inviting - we walked around for a long time
 
 <p align="center">
-<img src="UttariBetta Pics/IMG_20190811_055327_1.jpg" width="99.4%"><br><br>
-<img src="UttariBetta Pics/IMG_20190811_055721_1.jpg" width="49.4%"> <img src="UttariBetta Pics/IMG_20190811_062340_1.jpg" width="49.4%"><br><br>
-<img src="UttariBetta Pics/IMG_20190811_062833_1.jpg" width="49.4%"> <img src="UttariBetta Pics/IMG_20190811_063736_1.jpg" width="49.4%">
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_055327_1.jpg" width="99.4%"><br><br>
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_055721_1.jpg" width="49.4%"> <img loading="lazy" src="UttariBetta Pics/IMG_20190811_062340_1.jpg" width="49.4%"><br><br>
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_062833_1.jpg" width="49.4%"> <img loading="lazy" src="UttariBetta Pics/IMG_20190811_063736_1.jpg" width="49.4%">
 </p>
 
 - After about an hour, we started the descent, this time looking at the beautiful path we had come by
@@ -85,15 +87,15 @@ August mid
 	- It took us about 45 minutes to descend, stopping every once in a while to click pictures
 
 <p align="center">
-<img src="UttariBetta Pics/IMG_20190811_064338_1.jpg" width="35.6%"> <img src="UttariBetta Pics/IMG_20190811_064645_1.jpg" width="63.2%"><br><br>
-<img src="UttariBetta Pics/IMG_20190811_065035_1.jpg" width="62.4%"> <img src="UttariBetta Pics/IMG_20190811_065157_1.jpg" width="36.4%"><br><br>
-<img src="UttariBetta Pics/IMG_20190811_065322_1.jpg" width="49.2%"> <img src="UttariBetta Pics/IMG_20190811_072356_1.jpg" width="49.2%">
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_064338_1.jpg" width="35.6%"> <img loading="lazy" src="UttariBetta Pics/IMG_20190811_064645_1.jpg" width="63.2%"><br><br>
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_065035_1.jpg" width="62.4%"> <img loading="lazy" src="UttariBetta Pics/IMG_20190811_065157_1.jpg" width="36.4%"><br><br>
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_065322_1.jpg" width="49.2%"> <img loading="lazy" src="UttariBetta Pics/IMG_20190811_072356_1.jpg" width="49.2%">
 </p>
 
 - Finally we reached the bottom and saw in full, the hill that we had spent the night on
 
 <p align="center">
-<img src="UttariBetta Pics/IMG_20190811_071359_1.jpg" width="99.4%">
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_071359_1.jpg" width="99.4%">
 </p>
 
 - We boarded the bus, stopped in between for a quick breakfast and reached Bangalore by 11am, bringing the short and sweet trip to a close

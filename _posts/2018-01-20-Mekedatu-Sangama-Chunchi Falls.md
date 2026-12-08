@@ -9,6 +9,8 @@ ogimage: Mekedatu Pics/DSC_0082_1_1.jpg
 url: Mekedatu-Sangama-Chunchi-Falls
 featured: false
 hidden: false
+description: "Mekedatu, Sangama and Chunchi Falls in one day from Bangalore: the Kaveri gorge, river bed and waterfall, with route, costs and tips."
+image: "/Mekedatu Pics/DSC_0082_1_1.jpg"
 ---
 
 Mekedatu - Sangam - Chunchi Falls is a great power-packed one day trip from Bangalore, offering a shallow river bed to relax or play in, a ferocious river flowing through a narrow gorge to marvel at and a pretty waterfall to sit calmly by. Mekedatu is a unique feat of nature where the mightly Kaveri river flows through a narrow passage of ~20m between two huge cliffs. Just choose a day with good weather and go for it.
@@ -59,16 +61,16 @@ January mid
 	- We first spent some time on the bank, took a round of the entire area, checking out the small entrapments of water created on the sides, clicking pictures
 
 <p align="center">
-<img src="Mekedatu Pics/DSC_0001_1.jpg" width="99.4%" alt="Sangama near Mekedatu"><br><br>
-<img src="Mekedatu Pics/DSC_0066_1.jpg" width="99.4%" alt="Sangama near Mekedatu"><br><br>
-<img src="Mekedatu Pics/DSC_0060_1.jpg" width="49.2%" alt="Sangama near Mekedatu"> <img src="Mekedatu Pics/DSC_0046_1.jpg" width="49.2%" alt="Sangama near Mekedatu">
+<img loading="lazy" src="Mekedatu Pics/DSC_0001_1.jpg" width="99.4%" alt="Sangama near Mekedatu"><br><br>
+<img loading="lazy" src="Mekedatu Pics/DSC_0066_1.jpg" width="99.4%" alt="Sangama near Mekedatu"><br><br>
+<img loading="lazy" src="Mekedatu Pics/DSC_0060_1.jpg" width="49.2%" alt="Sangama near Mekedatu"> <img loading="lazy" src="Mekedatu Pics/DSC_0046_1.jpg" width="49.2%" alt="Sangama near Mekedatu">
 </p>
 
 - Finally we rolled up our trousers and entered the water, jumping from one rock to the other to reach the small island created in the middle of the river (where we also sat and chilled for a while), and ultimately the other side of the river
 	- You need to cross the river to reach Mekedatu. In case you don't want to do it on foot, a coracle (a round boat made of bamboo and wood) can ferry you to the other side
 
 <p align="center">
-<img src="Mekedatu Pics/DSC_0039_1.jpg" width="99.4%" alt="Sangama near Mekedatu">
+<img loading="lazy" src="Mekedatu Pics/DSC_0039_1.jpg" width="99.4%" alt="Sangama near Mekedatu">
 </p>
 
 - From this side, a rickety bus took us to **Mekedatu** (~4 kms away), charging Rs. 40 for the to and fro journey
@@ -78,7 +80,7 @@ January mid
 	- "Mekedatu" in Kannada means "goat's leap" (meke = goat, datu = cross), hence meaning that the passage was so narrow in the past that goats could cross over
 
 <p align="center">
-<img src="Mekedatu Pics/Mekedatu_1.jpg" width="99.4%" alt="Mekedatu">
+<img loading="lazy" src="Mekedatu Pics/Mekedatu_1.jpg" width="99.4%" alt="Mekedatu">
 </p>
 
 - We came back to Sangam, crossed the river and headed to **Chunchi Falls**
@@ -88,9 +90,9 @@ January mid
 	- Chunchi Falls are not as popular as Sangam and Mekedatu, hence you can expect solitude. We sat there for a while, listening to music, clicking pictures
 
 <p align="center">
-<img src="Mekedatu Pics/DSC_0091_1.jpg" width="99.4%" alt="Chunchi Falls near Mekedatu Sangama"><br><br>
-<img src="Mekedatu Pics/DSC_0082_1.jpg" width="99.4%" alt="Chunchi Falls near Mekedatu Sangama"><br><br>
-<img src="Mekedatu Pics/DSC_0095_1.jpg" width="49.2%" alt="Chunchi Falls near Mekedatu Sangama"> <img src="Mekedatu Pics/DSC_0096_1.jpg" width="49.2%" alt="Chunchi Falls near Mekedatu Sangama">
+<img loading="lazy" src="Mekedatu Pics/DSC_0091_1.jpg" width="99.4%" alt="Chunchi Falls near Mekedatu Sangama"><br><br>
+<img loading="lazy" src="Mekedatu Pics/DSC_0082_1.jpg" width="99.4%" alt="Chunchi Falls near Mekedatu Sangama"><br><br>
+<img loading="lazy" src="Mekedatu Pics/DSC_0095_1.jpg" width="49.2%" alt="Chunchi Falls near Mekedatu Sangama"> <img loading="lazy" src="Mekedatu Pics/DSC_0096_1.jpg" width="49.2%" alt="Chunchi Falls near Mekedatu Sangama">
 </p>
 
 - We walked back to the parking, drank coconut water and headed back to Bangalore

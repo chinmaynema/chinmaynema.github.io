@@ -1,4 +1,5 @@
 User-agent: *
-Disallow: /thankyou/
-Noindex: /thankyou/
+Disallow: /thankyou
+Disallow: /thank-you
+
 Sitemap: https://onetriptoanother.com/sitemap.xml

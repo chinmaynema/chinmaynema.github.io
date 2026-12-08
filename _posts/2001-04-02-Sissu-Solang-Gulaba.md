@@ -9,6 +9,7 @@ ogimage: Sissu Pics/
 url: Sissu
 featured: false
 hidden: true
+published: false
 ---
 
 Xx
@@ -64,7 +65,7 @@ April beginning
 - Xx
 
 <p align="center">
-<img src="Kutla Pics/Kutla2.jpg" width="99.4%" alt="Tosh from Kutla">
+<img loading="lazy" src="Kutla Pics/Kutla2.jpg" width="99.4%" alt="Tosh from Kutla">
 </p>
 
 ## Major Expenses

@@ -1,6 +1,8 @@
 ---
 layout: page
-title: About Chinmay - One Trip to Another
+title: About Chinmay Nema
+description: "Hi, I'm Chinmay Nema – I travel to go back to first principles. Who I am, where I've lived, and why I write One Trip To Another."
+image: /assets/images/pages/about/About_1.jpg
 heading: About
 featured_image: /assets/images/pages/about/About.jpg
 ogimage: assets/images/pages/about/About_1.jpg

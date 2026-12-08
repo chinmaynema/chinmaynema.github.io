@@ -9,6 +9,8 @@ ogimage: Tosh/IMG_20210512_192510_763_1.jpg
 url: Tosh
 featured: false
 hidden: false
+description: "Kasol, Chalal and Tosh itinerary in Parvati Valley, Himachal: how to reach, where to stay, cafes, treks, costs and tips for backpackers."
+image: "/Tosh/IMG_20210512_192510_763_1.jpg"
 ---
 
 These villages in the Parvati Valley are a part of the (in)famous hippie trail of India, known by various names - "Mini Israel of India", "Mini Amsterdam of India", "Smoker's Paradise". They are favourite destinations for backpackers from India and beyond, because of their wonderful weather, beautiful views, serene environment, natural herbs, cafes serving global cuisines, hippie culture and crazy parties. You see fewer families / honeymooners and more youngsters. I think they are on most people's bucketlist, and rightly so!
@@ -77,7 +79,7 @@ April beginning
 </table>
 
 <p align="center">
-<img src="Tosh/Tosh - Best Area.png" width="90%" alt="Best area to stay in Tosh town">
+<img loading="lazy" src="Tosh/Tosh - Best Area.png" width="90%" alt="Best area to stay in Tosh town">
 </p>
 
 ## Itinerary
@@ -95,7 +97,7 @@ April beginning
 	-   I had been advised by some of my Himachali friends that there is not much in Kasol, hence I decided to move on
 
 <p align="center">
-<img src="Tosh/20210409_113523_1.jpg" width="100%" alt="Parvati River, Kasol">
+<img loading="lazy" src="Tosh/20210409_113523_1.jpg" width="100%" alt="Parvati River, Kasol">
 </p>
 
 - Next stop was **Chalal**, a beautiful, tiny hamlet on the other side of the river
@@ -104,7 +106,7 @@ April beginning
 	- I headed straight to **Freedom Cafe**, a psychedelic themed cafe, for a scrumptious meal. There was one such party being hosted by them that night
 
 <p align="center">
-<img src="Tosh/Chalal Bridge.jpg" width="100%" alt="Chalal Bridge, Kasol">
+<img loading="lazy" src="Tosh/Chalal Bridge.jpg" width="100%" alt="Chalal Bridge, Kasol">
 </p>
 
 - After roaming around Chalal for a while, I headed back to Kasol, to catch the bus to **Barshaini**
@@ -120,7 +122,7 @@ April beginning
 	- One amazing thing about Tosh was that everyone instantly became a friend - fellow guests and even the hotel staff!
 
 <p align="center">
-<img src="Tosh/IMG_20210511_190922_975.jpg" width="49.4%" alt="Pink Floyd Cafe, Tosh"> <img src="Tosh/IMG_20210511_190923_038.jpg" width="49.4%" alt="Pink Floyd Cafe, Tosh">
+<img loading="lazy" src="Tosh/IMG_20210511_190922_975.jpg" width="49.4%" alt="Pink Floyd Cafe, Tosh"> <img loading="lazy" src="Tosh/IMG_20210511_190923_038.jpg" width="49.4%" alt="Pink Floyd Cafe, Tosh">
 </p>
 
 <span style="color: #000000">**Day 2: Tosh Waterfall, Kutla**</span>
@@ -129,7 +131,7 @@ April beginning
 	- Please check out this post on <a href="https://onetriptoanother.com/Kutla">Kutla</a> for more details about this day trip. I think you must definitely include it in your itinerary
 
 <p align="center">
-<img src="Kutla Pics/Kutla3.jpg" width="100%" alt="Parvati River, Kasol">
+<img loading="lazy" src="Kutla Pics/Kutla3.jpg" width="100%" alt="Parvati River, Kasol">
 </p>
 
 - The evening was again well-spent at the cafe, in the company of the book, music and newfound friends

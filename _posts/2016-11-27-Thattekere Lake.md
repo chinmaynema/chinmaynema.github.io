@@ -9,6 +9,8 @@ ogimage: Thattekere Lake Pics/DSC_0004_1_1.jpg
 url: Thattekere-Lake
 featured: false
 hidden: false
+description: "Thattekere Lake near Bangalore: a quiet, uncrowded lake for a one-day drive. How to get there, what to expect, best time and practical tips."
+image: "/Thattekere Lake Pics/DSC_0004_1_1.jpg"
 ---
 
 While there are tonnes of lakes in and around Bangalore, I think Thattekere Lake stands out because of its size, but more importantly, because of being so cut-off from the mainstream. It is a pure delight to sit here alone in the early morning hours of the day.
@@ -60,17 +62,17 @@ November end
 	- There was a barricade restricting access to the lake: seems rumour number 2 was actually true! But we crossed it and proceeded towards the water
 
 <p align="center">
-<img src="Thattekere Lake Pics/DSC_0002_1.jpg" width="99.4%" alt="Thattekere Lake"><br><br>
-<img src="Thattekere Lake Pics/IMG_20161127_143823_1.jpg" width="49%" alt="Thattekere Lake"> <img src="Thattekere Lake Pics/IMG_20161127_140358_1.jpg" width="49.8%" alt="Thattekere Lake"><br><br>
-<img src="Thattekere Lake Pics/DSC_0003_1.jpg" width="66.1%" alt="Thattekere Lake"> <img src="Thattekere Lake Pics/IMG_20161127_144013_1.jpg" width="32.7%" alt="Animals at Thattekere Lake">
+<img loading="lazy" src="Thattekere Lake Pics/DSC_0002_1.jpg" width="99.4%" alt="Thattekere Lake"><br><br>
+<img loading="lazy" src="Thattekere Lake Pics/IMG_20161127_143823_1.jpg" width="49%" alt="Thattekere Lake"> <img loading="lazy" src="Thattekere Lake Pics/IMG_20161127_140358_1.jpg" width="49.8%" alt="Thattekere Lake"><br><br>
+<img loading="lazy" src="Thattekere Lake Pics/DSC_0003_1.jpg" width="66.1%" alt="Thattekere Lake"> <img loading="lazy" src="Thattekere Lake Pics/IMG_20161127_144013_1.jpg" width="32.7%" alt="Animals at Thattekere Lake">
 </p>
 
 - We sat at the lake for about 1.5 hours - clicking pictures, chilling, chatting, eating, napping
 	- The lake is located in the middle of a dense forest. The area is also an Elephant Crossing Zone - with cautionary boards and electric fences / barbed wires all around, proving rumour number 3 also true!
 
 <p align="center">
-<img src="Thattekere Lake Pics/DSC_0004_1.jpg" width="99.4%" alt="Thattekere Lake - No Crowd"><br><br>
-<img src="Thattekere Lake Pics/DSC_0008_1.jpg" width="49.4%" alt="Thattekere Lake - No Crowd"> <img src="Thattekere Lake Pics/DSC_0009_1.jpg" width="49.4%" alt="Thattekere Lake - No Crowd">
+<img loading="lazy" src="Thattekere Lake Pics/DSC_0004_1.jpg" width="99.4%" alt="Thattekere Lake - No Crowd"><br><br>
+<img loading="lazy" src="Thattekere Lake Pics/DSC_0008_1.jpg" width="49.4%" alt="Thattekere Lake - No Crowd"> <img loading="lazy" src="Thattekere Lake Pics/DSC_0009_1.jpg" width="49.4%" alt="Thattekere Lake - No Crowd">
 </p>
 
 - We definitely did not want to test out rumour number 1, but even before we could, an old forest guard appeared at the barricade and started yelling at us in Kannada

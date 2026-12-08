@@ -9,6 +9,8 @@ ogimage: assets/images/posts/IMG_20170827_125531293_HDR_1_1.jpg
 url: One-Day-Trips-From-Bangalore
 featured: false
 hidden: false
+description: "The complete list of one day trips from Bangalore: hills, treks, waterfalls, lakes, forts and temples, with distance and my personal guides."
+image: "/assets/images/posts/IMG_20170827_125531293_HDR_1_1.jpg"
 ---
 
 Bangalore is truly blessed to have a rich list of interesting places to visit nearby - from palaces and forts to temples, natural rock formations to hills, lakes to waterfalls and rivers - all within a day's scope. I don't think any other metro city can boast of such a long list of One Day Trips.
@@ -18,7 +20,7 @@ I have compiled a list of all the one day trips from Bangalore that I am aware o
 ### 1. <a href="https://onetriptoanother.com/Savandurga">Savandurga</a>
 
 <p align="center">
-<img src="Savandurga Pics/DSC_0049_1.jpg" width="80%">
+<img loading="lazy" src="Savandurga Pics/DSC_0049_1.jpg" width="80%">
 </p>
 
 <table style="width:100%">
@@ -40,7 +42,7 @@ I have compiled a list of all the one day trips from Bangalore that I am aware o
 ### 2. <a href="https://onetriptoanother.com/Shivanasamudra">Shivanasamudra</a>
 
 <p align="center">
-<img src="Shivanasamudra Pics/DSC_0026Y_1.jpg" width="80%">
+<img loading="lazy" src="Shivanasamudra Pics/DSC_0026Y_1.jpg" width="80%">
 </p>
 
 <table style="width:100%">
@@ -62,7 +64,7 @@ I have compiled a list of all the one day trips from Bangalore that I am aware o
 ### 3. <a href="https://onetriptoanother.com/Hogenakkal-Falls">Hogenakkal Falls</a>
 
 <p align="center">
-<img src="Hogenakkal Pics/IMG_20181201_143544653_1.jpg" width="80%">
+<img loading="lazy" src="Hogenakkal Pics/IMG_20181201_143544653_1.jpg" width="80%">
 </p>
 
 <table style="width:100%">
@@ -85,7 +87,7 @@ I have compiled a list of all the one day trips from Bangalore that I am aware o
 ### 4. <a href="https://onetriptoanother.com/Nandi-Hills">Nandi Hills</a>
 
 <p align="center">
-<img src="Nandi Hills Pics/NandiHillsView.jpg" width="80%">
+<img loading="lazy" src="Nandi Hills Pics/NandiHillsView.jpg" width="80%">
 </p>
 
 <table style="width:100%">
@@ -107,7 +109,7 @@ I have compiled a list of all the one day trips from Bangalore that I am aware o
 ### 5. <a href="https://onetriptoanother.com/Ramanagara-Kanva">Ramanagara - Kanva Dam</a>
 
 <p align="center">
-<img src="Ramanagara-Kanva Pics/RamanagaraCover.jpg" width="80%">
+<img loading="lazy" src="Ramanagara-Kanva Pics/RamanagaraCover.jpg" width="80%">
 </p>
 
 <table style="width:100%">
@@ -130,7 +132,7 @@ Ramanagara - Kanva Dam: 16 kms either way</td>
 ### 6. <a href="https://onetriptoanother.com/Mekedatu-Sangama-Chunchi-Falls">Mekedatu - Sangam - Chunchi Falls</a>
 
 <p align="center">
-<img src="Mekedatu Pics/DSC_0082_1.jpg" width="80%">
+<img loading="lazy" src="Mekedatu Pics/DSC_0082_1.jpg" width="80%">
 </p>
 
 <table style="width:100%">
@@ -154,7 +156,7 @@ Ramanagara - Kanva Dam: 16 kms either way</td>
 ### 7. <a href="https://onetriptoanother.com/Uttari-Betta-Trek">Uttari Betta (Hutridurga) Trek</a>
 
 <p align="center">
-<img src="UttariBetta Pics/IMG_20190811_065035_1.jpg" width="80%">
+<img loading="lazy" src="UttariBetta Pics/IMG_20190811_065035_1.jpg" width="80%">
 </p>
 
 <table style="width:100%">
@@ -176,7 +178,7 @@ Ramanagara - Kanva Dam: 16 kms either way</td>
 ### 8. <a href="https://onetriptoanother.com/Thattekere-Lake">Thattekere Lake</a>
 
 <p align="center">
-<img src="Thattekere Lake Pics/DSC_0004_1.jpg" width="80%">
+<img loading="lazy" src="Thattekere Lake Pics/DSC_0004_1.jpg" width="80%">
 </p>
 
 <table style="width:100%">

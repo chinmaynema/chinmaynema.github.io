@@ -4,12 +4,7 @@ disqus: false
 post_class: post-template
 ---
 
-<head>
-    <meta property="fb:admins" content="{chinmay.nema}"/>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8493889079044251"
-     crossorigin="anonymous"></script>
-<script type="text/javascript" src="https://cdn.zecko.co/test@publisher.com/product7600475111670.js"></script>
-</head>
+<script type="text/javascript" src="https://cdn.zecko.co/test@publisher.com/product7600475111670.js" async></script>
     <main id="main" class="site-main">
     
         <article class="post-full inner">
@@ -23,9 +18,9 @@ post_class: post-template
                 {% if page.tags.size > 0 %}
                 <div class="post-tags">
                     {% for tag in page.tags %} {% if forloop.index == page.tags.size %}
-                    <a href='{{ site.baseurl }}tag/{{ tag | downcase | replace: ' ', '- ' }}/'>{{ tag | camelcase }}</a>
+                    <a href='{{ site.baseurl }}/tag/{{ tag | downcase | replace: ' ', '-' }}/'>{{ tag | camelcase }}</a>
                     {% else %}
-                    <a href='{{ site.baseurl }}tag/{{ tag | downcase | replace: ' ', '- ' }}/'>{{ tag | camelcase }}</a>
+                    <a href='{{ site.baseurl }}/tag/{{ tag | downcase | replace: ' ', '-' }}/'>{{ tag | camelcase }}</a>
                     {% endif %}
                     {% endfor %}
                 </div>
@@ -35,7 +30,7 @@ post_class: post-template
             <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_GB/sdk.js#xfbml=1&version=v7.0" nonce="2F7lkWVV"></script>
             {% if page.featured_image %}
             <div class="post-thumbnail">
-                <img src="{{ site.baseurl }}{{ page.featured_image }}" alt="{{ page.title }}">
+                <img src="{{ site.baseurl }}/{{ page.featured_image }}" alt="{% if page.featured_image_alt %}{{ page.featured_image_alt }}{% else %}{{ page.heading }}{% endif %}" fetchpriority="high">
             </div>
             {% endif %}
             <div class="post-content">
@@ -62,7 +57,7 @@ post_class: post-template
             <article class="post">
                 <header class="post-header">
                     <div class="post-meta">
-                        <time class="published" datetime="{{page.previous.date | date: '%B %-d, %Y'}}">{{page.previous.date
+                        <time class="published" datetime="{{page.previous.date | date: '%Y-%m-%d'}}">{{page.previous.date
                             | date: "%B %-d, %Y"}}</time>
                     </div>
                     <h3 class="post-title"><a href="{{ site.baseurl }}{{page.previous.url}}">{{page.previous.heading}}</a></h3>
@@ -86,7 +81,7 @@ post_class: post-template
             <article class="post">
                 <header class="post-header">
                     <div class="post-meta">
-                        <time class="published" datetime="{{page.next.date | date: '%B %-d, %Y'}}">{{page.next.date |
+                        <time class="published" datetime="{{page.next.date | date: '%Y-%m-%d'}}">{{page.next.date |
                             date: "%B %-d, %Y"}}</time>
                     </div>
                     <h3 class="post-title"><a href="{{ site.baseurl }}{{page.next.url}}">{{page.next.heading}}</a></h3>
@@ -116,7 +111,7 @@ post_class: post-template
             <h2 class="tagcloud-title">Tags</h2>
             <div class="tag-links">
                 {% for tag in sortedTags %}
-                <a href='{{ site.production_url }}tag/{{ tag | downcase | replace: ' ', '- ' }}/'>{{ tag | camelcase }}</a>
+                <a href='{{ site.baseurl }}/tag/{{ tag | downcase | replace: ' ', '-' }}/'>{{ tag | camelcase }}</a>
                 {% endfor %}
             </div><!-- .tag-links -->
         </section><!-- .tagcloud -->

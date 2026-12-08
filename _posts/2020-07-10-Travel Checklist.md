@@ -9,6 +9,8 @@ ogimage: assets/images/posts/TravelChecklist_1.jpg
 url: Travel-Checklist
 featured: false
 hidden: false
+description: "An exhaustive travel packing checklist – documents, clothes, toiletries, gadgets, medicines and pre-trip to-dos – so you never forget anything."
+image: "/assets/images/posts/TravelChecklist_1.jpg"
 ---
 
 Always end up missing something or the other while travelling? I know that feeling! So here's an exhaustive checklist for you so that now on, you never miss anything on your trips.

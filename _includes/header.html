@@ -15,12 +15,12 @@
                 </p>
                 <div class="site-identity">
                     {% if site.name %}
-                    <h1 class="site-title">
+                    {% if page.url == "/" %}<h1 class="site-title">{% else %}<p class="site-title">{% endif %}
                         <a href="{{ site.baseurl }}/">{{site.name}}</a>
-                    </h1>
+                    {% if page.url == "/" %}</h1>{% else %}</p>{% endif %}
                     {% endif %}
                     {% if site.description %}
-                    <p class="site-description">{{site.description}}</p>
+                    <p class="site-description">{{site.author.name}}</p>
                     {% endif %}
                 </div><!-- .site-identity -->
                 {% endif %}
@@ -47,4 +47,4 @@
 
         </div><!-- .site-header-inside -->
     </div><!-- .site-header-wrap -->
-</header><!-- .site-header -->
+</header><!-- .site-header -->
