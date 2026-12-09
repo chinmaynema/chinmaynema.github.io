@@ -7,8 +7,7 @@
         {% endif %}
         <header class="post-header">
             <div class="post-meta">
-                <time class="published" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y"
-                    }}</time>
+                {% assign shown_date = post.last_modified_at | default: post.date %}<time class="published" datetime="{{ shown_date | date: '%Y-%m-%d' }}">{{ shown_date | date: "%B %-d, %Y" }}</time>
             </div><!-- .post-meta -->
             <h2 class="post-title">
                 <a href="{{ site.baseurl }}{{ post.url }}" rel="bookmark">{{ post.heading }}</a>

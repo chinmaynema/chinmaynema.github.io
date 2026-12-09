@@ -58,8 +58,7 @@ post_class: post-template
             <article class="post">
                 <header class="post-header">
                     <div class="post-meta">
-                        <time class="published" datetime="{{page.previous.date | date: '%Y-%m-%d'}}">{{page.previous.date
-                            | date: "%B %-d, %Y"}}</time>
+                        {% assign nd = page.previous.last_modified_at | default: page.previous.date %}<time class="published" datetime="{{ nd | date: '%Y-%m-%d' }}">{{ nd | date: "%B %-d, %Y" }}</time>
                     </div>
                     <h3 class="post-title"><a href="{{ site.baseurl }}{{page.previous.url}}">{{page.previous.heading}}</a></h3>
                     <p class="post-tags">
@@ -82,8 +81,7 @@ post_class: post-template
             <article class="post">
                 <header class="post-header">
                     <div class="post-meta">
-                        <time class="published" datetime="{{page.next.date | date: '%Y-%m-%d'}}">{{page.next.date |
-                            date: "%B %-d, %Y"}}</time>
+                        {% assign nd = page.next.last_modified_at | default: page.next.date %}<time class="published" datetime="{{ nd | date: '%Y-%m-%d' }}">{{ nd | date: "%B %-d, %Y" }}</time>
                     </div>
                     <h3 class="post-title"><a href="{{ site.baseurl }}{{page.next.url}}">{{page.next.heading}}</a></h3>
                     <p class="post-tags">
