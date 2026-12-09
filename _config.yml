@@ -26,9 +26,8 @@ production_url: https://onetriptoanother.com/
 url: "https://onetriptoanother.com"
 # disqus: 'justgoodthemes'
 mailchimp_url: 'https://onetriptoanother.us10.list-manage.com/subscribe/post?u=be6be26bf7dc215ff3f889c9a&amp;id=c0bad4bb03'
-# Google Analytics 4 measurement ID (G-XXXXXXX). The old UA-170227368-1
-# property stopped collecting data in July 2023, so it has been removed.
-# ga_analytics: 'G-XXXXXXXXXX'
+# Google Analytics 4 measurement ID (web stream "One Trip To Another - GA4")
+ga_analytics: 'G-XPLW6MMLY2'
 
 # Contact form setings
 email: chinmay.nema1993@gmail.com
