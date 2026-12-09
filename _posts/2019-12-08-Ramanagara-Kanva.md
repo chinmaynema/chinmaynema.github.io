@@ -106,8 +106,8 @@ December beginning
 	- I had time on hand, so I decided to figure out a way to get closer!
 
 <p align="center">
-<strong>Map of Ramanagara hills and Kanva Dam</strong><br>
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1sWtkrfQtLtIEPw-xXSYA2F3Yzn5EwiNR" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Ramanagara hills and Kanva Dam"></iframe><br></p>
+<strong>Map of Ramadevara Betta and Kanva Dam, with the way to the top of the dam</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1sWtkrfQtLtIEPw-xXSYA2F3Yzn5EwiNR" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Ramadevara Betta and Kanva Dam, with the way to the top of the dam"></iframe><br></p>
 
 - I drove a little further and found a road going next to the dam. From that road, I saw a shepherd feeding his sheep on the slopes of the dam! I asked him how to reach there, parked the car on the roadside and climbed to the top of the dam
 	- Being alone on a dam is one of the most amazing feelings: alone, in front of a vast water body, which is totally calm, held together by a wall of rock, on which you stand. I have had this opportunity some times now and always look forward to it

@@ -119,8 +119,8 @@ April beginning
 ## Itinerary
 
 <p align="center">
-<strong>Map of Kasol, Chalal, Barshaini, Tosh and Kutla</strong><br>
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1e-k6reQllsUB3UyM_ljTU9E24z2gqB14" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Kasol, Chalal, Barshaini, Tosh and Kutla"></iframe>
+<strong>Map of the route - Old Manali, Kasol, Chalal, Manikaran, Barshaini and Tosh</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1e-k6reQllsUB3UyM_ljTU9E24z2gqB14" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of the route - Old Manali, Kasol, Chalal, Manikaran, Barshaini and Tosh"></iframe>
 </p>
 
 <span style="color: #000000">**Day 1: Kasol, Chalal, Hike to Tosh**</span>

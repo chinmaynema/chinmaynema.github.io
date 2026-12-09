@@ -84,8 +84,8 @@ August mid
 	- At that hour, the bus journey passed like a breeze, especially once we were out of the city area
 
 <p align="center">
-<strong>Map of Hutridurga (Uttari Betta)</strong><br>
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=16XwXF_sockhtD1lvU84OuXGRnndPFtfc" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Hutridurga (Uttari Betta)"></iframe></p>
+<strong>Map of the trek route up Hutridurga (Uttari Betta)</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=16XwXF_sockhtD1lvU84OuXGRnndPFtfc" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of the trek route up Hutridurga (Uttari Betta)"></iframe></p>
 
 - Right away, we started the trek into the dark, armed with a flashlight each
 	- This was the first time I was trekking at night. Since you can not see anything, you need to be extra vigilant, strictly walk in a queue and definitely follow the instructions

@@ -85,8 +85,8 @@ September end
 	- It was a lovely drive - the road and the weather, both favourable
 
 <p align="center">
-<strong>Map of Shivanasamudra tourist places - Gaganachukki, Barachukki, Wesley Bridge</strong><br>
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1fPP8-JzuioYaJ_jCDeKeFtds9vkWWp0H" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Shivanasamudra tourist places - Gaganachukki, Barachukki, Wesley Bridge"></iframe></p>
+<strong>Map of Shivanasamudra tourist places - Gaganachukki, Barachukki, Wesley Bridge - and the route from Bangalore</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1fPP8-JzuioYaJ_jCDeKeFtds9vkWWp0H" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Shivanasamudra tourist places - Gaganachukki, Barachukki, Wesley Bridge - and the route from Bangalore"></iframe></p>
 
 - First came the **Gaganchukki Falls**. We parked and walked to the view point
 	- The Gaganachukki Falls are shaped like a huge horsetail. There are numerous streams of water falling steeply and vigorously from a height of ~98m. The access to the waterfall is restricted and hence can only be enjoyed from the view point, which has a strategically placed bench, giving a great balcony view!

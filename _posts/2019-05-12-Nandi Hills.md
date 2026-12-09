@@ -59,8 +59,8 @@ December beginning
 	- Parking is a pain at that hour - it's a narrow road and a long queue lines up
 
 <p align="center">
-<strong>Map of Nandi Hills</strong><br>
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1BwVcpQLsaOdJuUPLddsvB7Vf8X6IMjym" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Nandi Hills"></iframe>
+<strong>Nandi Hills map - route, sunrise point, temples and walking trail</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1BwVcpQLsaOdJuUPLddsvB7Vf8X6IMjym" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Nandi Hills map - route, sunrise point, temples and walking trail"></iframe>
 </p>
 
 - We went to the **Sunrise View Point** first. The view is amazing, but it's usually quite crowded

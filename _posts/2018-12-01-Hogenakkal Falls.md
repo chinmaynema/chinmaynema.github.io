@@ -81,8 +81,8 @@ December beginning (best time to visit is October to February)
 </table>
 
 <p align="center">
-<strong>Map of Hogenakkal Falls, the coracle route and viewpoint</strong><br>
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1-MQ8YYT47BF-gDTyYJg--QsQz5tYU5Et" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Hogenakkal Falls, the coracle route and viewpoint"></iframe></p>
+<strong>Map of the route from Bangalore to Hogenakkal Falls and the coracle route</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1-MQ8YYT47BF-gDTyYJg--QsQz5tYU5Et" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of the route from Bangalore to Hogenakkal Falls and the coracle route"></iframe></p>
 
 ## Itinerary
 
