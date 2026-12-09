@@ -11,6 +11,7 @@ featured: false
 hidden: false
 description: "An exhaustive travel packing checklist – documents, clothes, toiletries, gadgets, medicines and pre-trip to-dos – so you never forget anything."
 image: "/assets/images/posts/TravelChecklist_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Always end up missing something or the other while travelling? I know that feeling! So here's an exhaustive checklist for you so that now on, you never miss anything on your trips.
@@ -269,3 +270,9 @@ Always end up missing something or the other while travelling? I know that feeli
 </table>
 
 PS: Please drop me a message / comment in case I have missed anything important in the list - will update it
+
+## More Trips You May Like
+
+- [Kasol, Chalal & Tosh – itinerary and distances](/Kasol-Chalal-Tosh)
+- [Gokarna – beach trek and itinerary](/Gokarna)
+- [All one day trips from Bangalore (with distances)](/One-Day-Trips-From-Bangalore)

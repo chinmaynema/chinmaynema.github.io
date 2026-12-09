@@ -1,7 +1,7 @@
 ---
 layout: post
-title: Uttari Betta (Hutridurga) Trek - Itinerary and Tips
-heading: Uttari Betta (Hutridurga) - Night Trek
+title: Hutridurga (Uttari Betta) Trek – Night Trek & Sunrise near Bangalore
+heading: Hutridurga (Uttari Betta) - Night Trek
 tags: [hills, hiking, trekking, one day, Bangalore]
 featured_image_thumbnail: Uttari Betta (Hutridurga) Trek
 featured_image: UttariBetta Pics/IMG_20190811_065035_1.jpg
@@ -9,8 +9,9 @@ ogimage: UttariBetta Pics/IMG_20190811_065035_1_1.jpg
 url: Uttari-Betta-Trek
 featured: false
 hidden: false
-description: "Uttari Betta (Hutridurga) night trek near Bangalore: camping at the top, monsoon sunrise, difficulty, cost and tips for the sunrise trek."
+description: "Hutridurga (Uttari Betta) night trek near Kunigal, ~70-100 km from Bangalore: easy ~3 km trail, camping at the top, sunrise views, Kempegowda fort ruins and tips."
 image: "/UttariBetta Pics/IMG_20190811_065035_1_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 A "Sunrise Trek" sounds exciting, and it sure is! You trek at night, camp at the peak and wake up to a beautiful sunrise. Uttari Betta is one such option close to Bangalore. We opted for a trek organised by BMC, during the good monsoon months and it was a great experience by all measures.
@@ -18,6 +19,31 @@ A "Sunrise Trek" sounds exciting, and it sure is! You trek at night, camp at the
 Uttari Betta, also called Hutridurga, is one of the Navadurgas, the nine fortified hills around Bangalore. The ruins are still visible all along the way. Being fairly easy and short, it is a great place for a quick getaway for people of all ages.
 
 **Trek difficulty: Easy**
+
+## Quick Facts
+
+<table style="width:100%">
+<tr>
+    <td width="25%">Location</td>
+    <td>Near Kunigal, Tumkur district - one of the Navadurgas, the nine hill forts around Bangalore</td>
+</tr>
+<tr>
+    <td width="25%">Distance from Bangalore</td>
+    <td>~70-100 km depending on where you start; our bus took ~2.5 hours from Indiranagar at night</td>
+</tr>
+<tr>
+    <td width="25%">Trek</td>
+    <td>~3 km one way, easy. ~1.5 hours up at night, ~45 minutes down</td>
+</tr>
+<tr>
+    <td width="25%">Highlights</td>
+    <td>Sunrise from the top, Shiva temple and ruins of Kempegowda's 16th-century fort on the way</td>
+</tr>
+<tr>
+    <td width="25%">Updated</td>
+    <td>Distances checked December 2026; cost is from my 2019 trip</td>
+</tr>
+</table>
 
 ## Duration and Time of Visit
 1 night<br>
@@ -28,7 +54,7 @@ August mid
 <table style="width:100%">
 <tr>
     <td width="22%">Route</td>
-    <td>Bangalore - Nandi Hills - Bangalore</td>
+    <td>Bangalore - Hutridurga (Uttari Betta) - Bangalore</td>
 </tr>
 <tr>
     <td width="22%">Mode</td>
@@ -58,7 +84,8 @@ August mid
 	- At that hour, the bus journey passed like a breeze, especially once we were out of the city area
 
 <p align="center">
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=16XwXF_sockhtD1lvU84OuXGRnndPFtfc" width="640" height="480"></iframe></p>
+<strong>Map of Hutridurga (Uttari Betta)</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=16XwXF_sockhtD1lvU84OuXGRnndPFtfc" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Hutridurga (Uttari Betta)"></iframe></p>
 
 - Right away, we started the trek into the dark, armed with a flashlight each
 	- This was the first time I was trekking at night. Since you can not see anything, you need to be extra vigilant, strictly walk in a queue and definitely follow the instructions
@@ -108,3 +135,22 @@ August mid
 - It can be windy at the top, hence it's advisable to carry an extra layer of clothing for the night
 - It’s best to wear a cap, apply sunscreen and carry sufficient water for the morning trek
 - You should carry the camping essentials (toiletries, first aid)
+
+
+## Frequently Asked Questions
+
+### Are Hutridurga and Uttari Betta the same?
+Yes - Uttari Betta and Hutridurga (also spelt Huthridurga or Hutri Betta) are the same hill near Kunigal.
+
+### How difficult is the Hutridurga trek?
+Easy. The trail is ~3 km of rock with patches of green. There is one spot with small steps cut into a boulder that needs care, especially at night.
+
+### Should I do the Hutridurga night trek?
+It's a great experience - you trek in the dark, sleep at the top and wake up to the sunrise. I'd only do the night trek with an organised group and a good flashlight.
+
+## More Trips You May Like
+
+- [All one day trips from Bangalore (with distances)](/One-Day-Trips-From-Bangalore)
+- [Savandurga – Asia's largest monolith hill](/Savandurga)
+- [Ramanagara & Kanva Dam – the Sholay hills](/Ramanagara-Kanva)
+- [Nandi Hills – sunrise trip](/Nandi-Hills)

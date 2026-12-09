@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Nandi Hills - Personal Itinerary, Things To Do, Tips
+title: Nandi Hills Itinerary – Sunrise, Things To Do & Tips
 heading: Nandi Hills - Bangalore's Pet Hill Station
 tags: [hills, hiking, roadtrip, one day, Bangalore]
 featured_image_thumbnail: Nandi Hills
@@ -11,6 +11,7 @@ featured: false
 hidden: false
 description: "Nandi Hills sunrise trip from Bangalore: timings, entry, parking, what to see at the top, crowd tips and a personal one-day itinerary."
 image: "/Nandi Hills Pics/NandiHillsView_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Wondering where to see a good sunrise near Bangalore? Ask any Bangalorean and Nandi Hills will be the concurrent answer! It's Bangalore's pet getaway destination, where crowds throng early morning on the weekends.
@@ -58,7 +59,8 @@ December beginning
 	- Parking is a pain at that hour - it's a narrow road and a long queue lines up
 
 <p align="center">
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1BwVcpQLsaOdJuUPLddsvB7Vf8X6IMjym" width="640" height="480"></iframe>
+<strong>Map of Nandi Hills</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1BwVcpQLsaOdJuUPLddsvB7Vf8X6IMjym" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Nandi Hills"></iframe>
 </p>
 
 - We went to the **Sunrise View Point** first. The view is amazing, but it's usually quite crowded
@@ -123,3 +125,9 @@ December beginning
 - Nandi Hills is very crowded on weekends. If possible, try to go early morning on a weekday
 - Obviously, monsoon is the best time to visit
 - Beware of monkeys - do not carry or keep food in the open
+
+## More Trips You May Like
+
+- [All one day trips from Bangalore (with distances)](/One-Day-Trips-From-Bangalore)
+- [Hutridurga (Uttari Betta) night trek](/Uttari-Betta-Trek)
+- [Savandurga – Asia's largest monolith hill](/Savandurga)

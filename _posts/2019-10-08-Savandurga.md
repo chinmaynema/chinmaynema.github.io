@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Savandurga - Personal Itinerary, Things To Do, Tips
+title: Savandurga Trek – Asia's Largest Monolith Hill near Bangalore
 heading: Savandurga - Largest Monolith Hill of Asia
 tags: [hills, hiking, trekking, roadtrip, one day, Bangalore]
 featured_image_thumbnail: View from Savandurga
@@ -11,6 +11,7 @@ featured: false
 hidden: false
 description: "Savandurga trek near Bangalore – Asia's largest monolith hill. Route, trek difficulty, best time, what to carry and a one-day itinerary."
 image: "/Savandurga Pics/DSC_0049_1_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Just an hour from Bangalore, is the largest monolith hill in Asia - Savandurga. It's a popular spot for everyone - picknickers, pilgrims, adventure enthusiasts and also those looking to simply chill while looking at a gorgeous view, like us. It is also one of the most frequented places near Bangalore, hence don't expect to find solitude! That said, since the trek is not easy, the population density is inversely proportional to the height from the bottom - that should be a good motivation to keep climbing on!
@@ -51,7 +52,8 @@ October beginning
 </table>
 
 <p align="center">
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1t5n-z7OXuFdH1U9xQ-Mz5mPn_wp7L6Vp" width="640" height="480"></iframe></p>
+<strong>Map of Savandurga and the route from Bangalore</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1t5n-z7OXuFdH1U9xQ-Mz5mPn_wp7L6Vp" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Savandurga and the route from Bangalore"></iframe></p>
 
 ## Itinerary
 
@@ -132,3 +134,10 @@ Source: MemExp Blog</p>
 - The network was fine for most part
 - Since the internal transportation is not that good, it's best to go to Savandurga by your own vehicle
 - <a href="https://rohangoel.com/blog/savandurga/">A picture-blog showing the trek route</a>
+
+## More Trips You May Like
+
+- [All one day trips from Bangalore (with distances)](/One-Day-Trips-From-Bangalore)
+- [Hutridurga (Uttari Betta) night trek](/Uttari-Betta-Trek)
+- [Ramanagara & Kanva Dam – the Sholay hills](/Ramanagara-Kanva)
+- [Thattekere Lake](/Thattekere-Lake)

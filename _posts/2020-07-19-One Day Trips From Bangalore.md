@@ -1,6 +1,6 @@
 ---
 layout: post
-title: List of One Day Trips from Bangalore - Weekend Getaways
+title: One Day Trips from Bangalore – 8 Places with Distance & Time
 heading: List of One Day Trips from Bangalore
 tags: [tips, roadtrip, one day, Bangalore, hills, lake, river, history, architecture, waterfall, hiking, trekking]
 featured_image_thumbnail:
@@ -9,13 +9,28 @@ ogimage: assets/images/posts/IMG_20170827_125531293_HDR_1_1.jpg
 url: One-Day-Trips-From-Bangalore
 featured: false
 hidden: false
-description: "The complete list of one day trips from Bangalore: hills, treks, waterfalls, lakes, forts and temples, with distance and my personal guides."
+description: "8 one day trips from Bangalore with distance and time: Savandurga, Shivanasamudra, Hogenakkal, Nandi Hills, Ramanagara, Mekedatu, Hutridurga, Thattekere."
 image: "/assets/images/posts/IMG_20170827_125531293_HDR_1_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Bangalore is truly blessed to have a rich list of interesting places to visit nearby - from palaces and forts to temples, natural rock formations to hills, lakes to waterfalls and rivers - all within a day's scope. I don't think any other metro city can boast of such a long list of One Day Trips.
 
 I have compiled a list of all the one day trips from Bangalore that I am aware of - including the ones that I have not visited till now myself. So I hope you pack your bags and don't let the next weekend go waste!
+
+## Quick Comparison
+
+<table style="width:100%">
+<tr><th>Place</th><th>Distance from Bangalore</th><th>Best for</th></tr>
+<tr><td><a href="/Savandurga">Savandurga</a></td><td>~60 km</td><td>Trekking a giant monolith</td></tr>
+<tr><td><a href="/Thattekere-Lake">Thattekere Lake</a></td><td>~45 km</td><td>A quiet lake at sunrise</td></tr>
+<tr><td><a href="/Nandi-Hills">Nandi Hills</a></td><td>~75 km</td><td>Sunrise above the clouds</td></tr>
+<tr><td><a href="/Ramanagara-Kanva">Ramanagara & Kanva Dam</a></td><td>~65 km</td><td>Trekking, vulture sanctuary, dam</td></tr>
+<tr><td><a href="/Uttari-Betta-Trek">Hutridurga (Uttari Betta)</a></td><td>~70-100 km</td><td>Night trek and camping</td></tr>
+<tr><td><a href="/Mekedatu-Sangama-Chunchi-Falls">Mekedatu - Sangam - Chunchi Falls</a></td><td>~95 km</td><td>River, gorge and waterfall</td></tr>
+<tr><td><a href="/Hogenakkal-Falls">Hogenakkal Falls</a></td><td>~125 km</td><td>Coracle ride through waterfalls</td></tr>
+<tr><td><a href="/Shivanasamudra">Shivanasamudra</a></td><td>~140 km</td><td>Big monsoon waterfalls</td></tr>
+</table>
 
 ### 1. <a href="https://onetriptoanother.com/Savandurga">Savandurga</a>
 
@@ -153,7 +168,7 @@ Ramanagara - Kanva Dam: 16 kms either way</td>
 </tr>
 </table>
 
-### 7. <a href="https://onetriptoanother.com/Uttari-Betta-Trek">Uttari Betta (Hutridurga) Trek</a>
+### 7. <a href="https://onetriptoanother.com/Uttari-Betta-Trek">Hutridurga (Uttari Betta) Trek</a>
 
 <p align="center">
 <img loading="lazy" src="UttariBetta Pics/IMG_20190811_065035_1.jpg" width="80%">

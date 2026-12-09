@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Gandikota - Personal Itinerary, Things To Do, Tips
+title: Gandikota Itinerary – 2-Day Trip Plan, Camping, Kayaking & Cost
 heading: Gandikota - Grand Canyon of India
 tags: [hills, river, hiking, trekking, history, architecture, roadtrip, two days, Bangalore, Hyderabad]
 featured_image_thumbnail: Grand Canyon of India
@@ -9,11 +9,33 @@ ogimage: Gandikota Pics/GandikotaCover_1.jpg
 url: Gandikota
 featured: false
 hidden: false
-description: "Gandikota, the Grand Canyon of India: 2-day itinerary from Bangalore or Hyderabad, gorge camping, fort, route, costs and tips."
+description: "2-day Gandikota itinerary from Bangalore or Hyderabad: the Grand Canyon of India, gorge camping, fort, kayaking, route and my trip costs (tent, kayaking)."
 image: "/Gandikota Pics/GandikotaCover_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Gandikota, popularly known as the Grand Canyon of India, is surprisingly not that popular! Its unique terrain makes it a one-of-a-kind place in India. This, clubbed with the amazing camping experience, makes it a real hidden gem. Unless you have already been to the Grand Canyon in the USA, I would definitely recommend you to visit Gandikota. The more I heard or read about it, the more I wanted to go there, and finally in August'19, a friend and I planned a weekend trip to Gandikota.
+
+## Quick Facts
+
+<table style="width:100%">
+<tr>
+    <td width="25%">Ideal duration</td>
+    <td>2 days, 1 night (camping by the gorge)</td>
+</tr>
+<tr>
+    <td width="25%">Camping</td>
+    <td>Rs. 900 per person including 3 meals (2019)</td>
+</tr>
+<tr>
+    <td width="25%">Kayaking</td>
+    <td>Rs. 250 per person (2019)</td>
+</tr>
+<tr>
+    <td width="25%">Updated</td>
+    <td>Checked December 2026; costs are from my 2019 trip</td>
+</tr>
+</table>
 
 ## Duration and Time of Visit
 2 days, 1 night<br>
@@ -177,3 +199,9 @@ August mid
 - If it's a busy weekend, it's best to reach a bit early so as to get a vacant tent
 - It's a good idea to carry some things to eat since all you get is fried rice at the campsite! There are only few small shops which serve some other cooked and packaged items
 - Carry the things you might need for camping (toiletries, first aid)
+
+## More Trips You May Like
+
+- [Chikmagalur – 2-day itinerary](/Chikmagalur)
+- [Gokarna – beach trek and itinerary](/Gokarna)
+- [Mahabalipuram – monuments and beach](/Mahabalipuram)

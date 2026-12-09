@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Chikmagalur - Personal Itinerary, Things To Do, Tips
+title: Chikmagalur 2-Day Itinerary – Tourist Places Map, Things To Do
 heading: Chikmagalur - Land of Coffee and Everything Beautiful
 tags: [hills, waterfall, lake, river, roadtrip, two days, Bangalore]
 featured_image_thumbnail: Chikmagalur
@@ -11,6 +11,7 @@ featured: true
 hidden: false
 description: "2-day Chikmagalur itinerary from Bangalore: Mullayanagiri, waterfalls, coffee estates and viewpoints, with stay options, costs and tips."
 image: "/Chikmagalur-Pics/DSC_0014_1_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Tucked in the foothills of the Mullayanagiri peak of the Western Ghats, lies the charming town of Chikmagalur, also called the "Land of Coffee". Having a pleasant weather, plenty of waterfalls, hills, amazing views and coffee estates, and being so close to Bangalore, it is one of the most popular getaways. There are just so many things to do in and around Chikmagalur that two days are not sufficient at all. You need to prioritise as per your interests, time and conveyance, and definitely plan multiple trips to Chikmagalur, since everything is worth it!
@@ -80,7 +81,8 @@ August mid
 	- At that hour, all routes feel amazing - no traffic and the sun rising up the window shield. Time flew by and we reached Chikmagalur ~8am
 
 <p align="center">
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1lqKJF0EqQ8_1JzfTUQjZTJW3R3ASgGmH" width="640" height="480"></iframe>
+<strong>Chikmagalur tourist places map</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1lqKJF0EqQ8_1JzfTUQjZTJW3R3ASgGmH" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Chikmagalur tourist places map"></iframe>
 </p>
 
 - We checked-in to our pre-booked rooms at **Hotel Vasanth Vihar**, freshened up and enquired about the best breakfast place around
@@ -180,3 +182,9 @@ August mid
 - To the above itinerary, if you want to hasten things, you can add one more place to both the days (out of Baba Budangiri, Kemmangundi, Hebbe Falls)
 - Mullayangiri trek starts from Sarpadhari (marked in the map). It's an easy, short trek, taking ~3hours while scaling up, hence definitely recommended
 - If you plan to trek, it’s best to wear a cap, apply sunscreen and carry sufficient water
+
+## More Trips You May Like
+
+- [Gandikota – the Grand Canyon of India](/Gandikota)
+- [Gokarna – beach trek and itinerary](/Gokarna)
+- [Shivanasamudra – Gaganachukki & Barachukki falls](/Shivanasamudra)

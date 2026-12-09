@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Alleppey-Varkala - Personal Itinerary, Things To Do, Tips
+title: Alleppey & Varkala Itinerary – Distance, Houseboat, Beaches & Cafes
 heading: Alleppey-Varkala - Houseboats and Beach Cafes
 tags: [beach, sea, chill, Kerala]
 featured_image_thumbnail: Houseboat in Alleppey
@@ -9,12 +9,42 @@ ogimage: Alleppey-Varkala Pics/IMG_20200118_133405_1_1.jpg
 url: Alleppey-Varkala
 featured: true
 hidden: false
-description: "3-day Alleppey and Varkala itinerary: houseboat stay on the backwaters, Varkala cliff and beach cafes, costs, bookings and tips."
+description: "3-day Alleppey and Varkala itinerary: houseboat on Vembanad lake, Varkala cliff cafes and beaches. Alleppey to Varkala is ~110-125 km (2-3 hrs). Costs and tips."
 image: "/Alleppey-Varkala Pics/IMG_20200118_133405_1_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 For our wing reunion from undergrad, the six of us wanted to go to a leisurely place, where we can spend more time together rather than at parties. Hence Goa was out (:P)! We also wanted a place with good connectivity so that all of us could be back to work via a morning flight. So most hill stations were out. And a place which had enough attractions for us to last 3 days. Kerala was definitely a strong contender, and we finally chose Alleppey - Varkala. And we were not disappointed!
 
+
+## Quick Facts
+
+<table style="width:100%">
+<tr>
+    <td width="25%">Alleppey to Varkala distance</td>
+    <td>~110-125 km by road depending on the route; about 2.5-3 hours by cab. Trains take about 1.5-2 hours</td>
+</tr>
+<tr>
+    <td width="25%">Kochi to Alleppey</td>
+    <td>~85 km, about 2 hours</td>
+</tr>
+<tr>
+    <td width="25%">Varkala to Thiruvananthapuram airport</td>
+    <td>About 1.5 hours by road</td>
+</tr>
+<tr>
+    <td width="25%">Houseboat</td>
+    <td>Rs. 9K to Rs. 1L per night; ours was Rs. 18,000 for 6 people (2020)</td>
+</tr>
+<tr>
+    <td width="25%">Time needed</td>
+    <td>1 day in Alleppey (houseboat) + 2 days in Varkala worked well for us</td>
+</tr>
+<tr>
+    <td width="25%">Updated</td>
+    <td>Distances checked December 2026; costs are from my 2020 trip</td>
+</tr>
+</table>
 
 ## Duration and Time of Visit
 3 days, 3 nights<br>
@@ -94,7 +124,8 @@ Varkala
 
 ## Itinerary
 <p align="center">
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1ar6WuoiWGjKD2T8hNDSqcxAA7DB7z8V4" width="640" height="480"></iframe></p>
+<strong>Map of Alleppey, Varkala and the places we visited</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1ar6WuoiWGjKD2T8hNDSqcxAA7DB7z8V4" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Alleppey, Varkala and the places we visited"></iframe></p>
 
 <span style="color: #000000">**Day 1: Houseboat tour and stay**</span>
 
@@ -249,3 +280,24 @@ Varkala:<br>
 	-	Docking location
 -	Alternate route: A better route for us would have been to land at Kochi, go to Alleppey, then Varkala and finally catch a flight from Thiruvananthapuram, which is just 1.5 hours from Varkala by road
 - Since we were short on time, we decided to spend only one day in Alleppey. On hindsight, I think it was a good decision as there is not much to do in Alleppey, especially for a bunch of college friends. You can also plan keeping this in mind
+
+
+## Frequently Asked Questions
+
+### How far is Varkala from Alleppey?
+Roughly 110-125 km by road, depending on the route. Our cab took about 3 hours with stops at empty beaches on the way. Trains between Alappuzha and Varkala Sivagiri take about 1.5-2 hours.
+
+### Alleppey or Varkala - which is better?
+They're very different. Alleppey is all about the backwaters - the houseboat is a one-of-a-kind experience, but beyond that there isn't much to do, especially for a group of friends. Varkala has the cliff cafes, beaches and a livelier vibe. If you're short on time, I'd do one day in Alleppey for the houseboat and the rest in Varkala.
+
+### Should I pre-book the houseboat in Alleppey?
+Yes, especially in the busy season. Check the number of rooms and washrooms, ask for real photos, check for AC (it's humid on the boat), food preferences and where it docks.
+
+### What's the best route for an Alleppey-Varkala trip?
+Fly into Kochi, go to Alleppey, then Varkala, and fly out of Thiruvananthapuram, which is just 1.5 hours from Varkala. We went back to Kochi, which cost us a 5-hour drive.
+
+## More Trips You May Like
+
+- [Gokarna – beach trek and itinerary](/Gokarna)
+- [Mahabalipuram – monuments and beach](/Mahabalipuram)
+- [Chikmagalur – 2-day itinerary](/Chikmagalur)

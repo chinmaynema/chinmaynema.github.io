@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Ramanagara-Kanva Dam - Personal Itinerary, Things To Do, Tips
+title: Ramanagara & Kanva Dam – Sholay Hills Trek and Day Trip
 heading: Ramanagara-Kanva Dam - The Land of Sholay
 tags: [hills, hiking, trekking, roadtrip, solo, one day, Bangalore]
 featured_image_thumbnail: Ramadevara Betta Hill
@@ -11,6 +11,7 @@ featured: false
 hidden: false
 description: "Ramanagara and Kanva Dam day trip from Bangalore: Ramadevara Betta (the Sholay hill), trek, route, costs and tips from a solo ride."
 image: "/Ramanagara-Kanva Pics/RamanagaraCover_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Who wouldn't get excited on knowing that Sholay was shot just 60 kms away from Bangalore? We sure did! One fine weekend, my flatmate and I decided to go on a short, relaxed roadtrip to Ramanagara, where the famous hill on which Gabbar once sat is located. Only unfortunately, my friend wasn't feeling well on the day of the trip and had to bail out. I decided to march on.
@@ -105,7 +106,8 @@ December beginning
 	- I had time on hand, so I decided to figure out a way to get closer!
 
 <p align="center">
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1sWtkrfQtLtIEPw-xXSYA2F3Yzn5EwiNR" width="640" height="480"></iframe><br></p>
+<strong>Map of Ramanagara hills and Kanva Dam</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1sWtkrfQtLtIEPw-xXSYA2F3Yzn5EwiNR" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Ramanagara hills and Kanva Dam"></iframe><br></p>
 
 - I drove a little further and found a road going next to the dam. From that road, I saw a shepherd feeding his sheep on the slopes of the dam! I asked him how to reach there, parked the car on the roadside and climbed to the top of the dam
 	- Being alone on a dam is one of the most amazing feelings: alone, in front of a vast water body, which is totally calm, held together by a wall of rock, on which you stand. I have had this opportunity some times now and always look forward to it
@@ -132,3 +134,9 @@ December beginning
 - Do carry an umbrella, especially during the monsoon or extreme sunshine
 - [Ramadevarabetta Vulture Sanctuary](https://www.conservationindia.org/case-studies/case-study-declaration-of-a-vulture-sanctuary-in-karnataka): Background of the setup of Ramadevarabetta Vulture Sanctuary
 - [Locations from Sholay](https://culturebowl.com/ramanagara/): Showing the popular spots, for Sholay fans
+
+## More Trips You May Like
+
+- [All one day trips from Bangalore (with distances)](/One-Day-Trips-From-Bangalore)
+- [Savandurga – Asia's largest monolith hill](/Savandurga)
+- [Hutridurga (Uttari Betta) night trek](/Uttari-Betta-Trek)

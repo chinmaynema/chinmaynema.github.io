@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Mekedatu-Sangama-Chunchi Falls - Itinerary, Things To Do
+title: Mekedatu, Sangama (Sangam) & Chunchi Falls – Day Trip from Bangalore
 heading: Mekedatu-Sangam-Chunchi Falls - Rivers and Gorges
 tags: [waterfall, river, hills, boating, roadtrip, one day, Bangalore]
 featured_image_thumbnail: Mekedatu-Sangam-Chunchi Falls
@@ -9,11 +9,37 @@ ogimage: Mekedatu Pics/DSC_0082_1_1.jpg
 url: Mekedatu-Sangama-Chunchi-Falls
 featured: false
 hidden: false
-description: "Mekedatu, Sangama and Chunchi Falls in one day from Bangalore: the Kaveri gorge, river bed and waterfall, with route, costs and tips."
+description: "Mekedatu, Sangama (Sangam) and Chunchi Falls in one day from Bangalore (~95 km): the Kaveri-Arkavathi confluence, Mekedatu gorge, Chunchi waterfall, route and tips."
 image: "/Mekedatu Pics/DSC_0082_1_1.jpg"
+last_modified_at: 2026-12-09
 ---
 
 Mekedatu - Sangam - Chunchi Falls is a great power-packed one day trip from Bangalore, offering a shallow river bed to relax or play in, a ferocious river flowing through a narrow gorge to marvel at and a pretty waterfall to sit calmly by. Mekedatu is a unique feat of nature where the mightly Kaveri river flows through a narrow passage of ~20m between two huge cliffs. Just choose a day with good weather and go for it.
+
+## Quick Facts
+
+<table style="width:100%">
+<tr>
+    <td width="25%">Distance from Bangalore</td>
+    <td>~95 km to Sangam, about 2.5 hours by car</td>
+</tr>
+<tr>
+    <td width="25%">Sangam (Sangama)</td>
+    <td>Confluence of the Kaveri and Arkavathi - shallow in non-monsoon months, great for stepping into the water</td>
+</tr>
+<tr>
+    <td width="25%">Mekedatu</td>
+    <td>~4 km from Sangam across the river; the Kaveri squeezes through a ~20 m wide gorge. Cross on foot or by coracle, then take the local bus</td>
+</tr>
+<tr>
+    <td width="25%">Chunchi Falls</td>
+    <td>On the way back towards Bangalore</td>
+</tr>
+<tr>
+    <td width="25%">Updated</td>
+    <td>Checked December 2026; costs are from my 2018 trip</td>
+</tr>
+</table>
 
 ## Duration and Time of Visit
 1 day<br>
@@ -54,7 +80,8 @@ January mid
 	- The last ~10 kms are very beautiful - going up and down on the curves of small hills, which finally end with a steep dip into the valley at Sangam
 
 <p align="center">
-<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1KZ6XW9Ua8ZThP_m7oPZBUu4XHhNcgkde" width="640" height="480"></iframe></p>
+<strong>Map of Sangam, Mekedatu and Chunchi Falls</strong><br>
+<iframe src="https://www.google.com/maps/d/u/1/embed?mid=1KZ6XW9Ua8ZThP_m7oPZBUu4XHhNcgkde" width="100%" height="450" style="border:0; max-width:640px;" loading="lazy" title="Map of Sangam, Mekedatu and Chunchi Falls"></iframe></p>
 
 - We parked in the designated area next to the rivers and headed for the water
 	- Sangam is the confluence of rivers Kaveri and Arkavathi. In non-monsoon months, both rivers run shallow, making it a great spot to step into the water. And that's exactly what we did!
@@ -115,3 +142,22 @@ January mid
 - Keep a lookout for the turn for Chunchi Falls - it is easy to miss
 - Do not get adventurous and try any stunts at Sangam or at Mekedatu - the rocks can be slippery. Many people have already lost their lives in this way
 - There are no good restaurants in the area, hence it's best to carry your own snacks and drinks
+
+
+## Frequently Asked Questions
+
+### Is Sangam the same as Sangama?
+Yes - Sangam or Sangama is where the Arkavathi joins the Kaveri, near Mekedatu.
+
+### How do I reach Mekedatu from Sangam?
+Cross the river (on foot when the water is low, or by coracle), and a local bus takes you ~4 km to Mekedatu. We paid Rs. 40 for the return trip.
+
+### Can you see Sangam, Mekedatu and Chunchi Falls in one day?
+Yes - leave Bangalore early, do Sangam and Mekedatu first, and stop at Chunchi Falls on the way back.
+
+## More Trips You May Like
+
+- [All one day trips from Bangalore (with distances)](/One-Day-Trips-From-Bangalore)
+- [Thattekere Lake](/Thattekere-Lake)
+- [Shivanasamudra – Gaganachukki & Barachukki falls](/Shivanasamudra)
+- [Hogenakkal Falls – coracle ride and best time to visit](/Hogenakkal-Falls)
