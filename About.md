@@ -29,4 +29,4 @@ Happy travels!
 
 ----
 
-In 2026, on one of my trips, I slipped on algae and had an unfortunate Straddle injury, which ruptured my urethra. I had to get multiple surgeries over 4 months. Sharing my experience in detail as a <a href="https://onetriptoanother.com/urethral-recovery-handbook.html">Urethral Recovery Handbook</a>, for the benefit of anyone else who might be going through the same.
+In 2026, on one of my trips, I was cycling when I slipped on algae and had an unfortunate straddle injury, which ruptured my urethra. I had to get multiple surgeries over 4 months. Sharing my experience in detail as a <a href="https://onetriptoanother.com/urethral-recovery-handbook.html">Urethral Recovery Handbook</a>, for the benefit of anyone else who might be going through the same.
